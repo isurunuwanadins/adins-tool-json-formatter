@@ -1,2 +1,7 @@
-# adins-tool-json-formatter
-JSON Formatter &amp; Validator Studio (tool) — Managed by Adins CMS Studio
+# JSON Formatter & Validator Studio
+
+- Type: `tool`
+- Slug: `json-formatter`
+- Current Version: `v1.0.0`
+
+Managed automatically via Adins CMS Studio.
